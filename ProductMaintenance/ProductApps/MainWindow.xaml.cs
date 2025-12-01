@@ -35,6 +35,7 @@ namespace ProductApps
                 cProduct.calTotalPayment();
                 totalPaymentTextBlock.Text = Convert.ToString(cProduct.TotalPayment);
                 totalChargeTextBlock.Text = (cProduct.TotalPayment + 25).ToString();
+                totalChargeAfterWrapTextBlock.Text = (cProduct.TotalPayment + 25 + 5).ToString(); 
             }
             catch (FormatException)
             {
