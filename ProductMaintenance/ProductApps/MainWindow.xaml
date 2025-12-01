@@ -18,6 +18,8 @@
         <TextBlock x:Name="totalChargeTextBlock" HorizontalAlignment="Left" Height="36" Margin="170,209,0,0" TextWrapping="Wrap" Text=" " VerticalAlignment="Top" Width="142"/>
         <Label Content="Total Charge after &#xD;&#xA;adding warp charge($5)" HorizontalAlignment="Left" Height="41" Margin="22,252,0,0" VerticalAlignment="Top" Width="138"/>
         <TextBlock x:Name="totalChargeAfterWrapTextBlock"  HorizontalAlignment="Left" Height="30" Margin="186,263,0,0" TextWrapping="Wrap" Text=" " VerticalAlignment="Top" Width="126"/>
+        <Label Content="Total Charge after GST @ 10%" HorizontalAlignment="Left" Height="52" Margin="5,298,0,0" VerticalAlignment="Top" Width="173"/>
+        <TextBlock x:Name="GSTTextBlock" HorizontalAlignment="Left" Height="37" Margin="186,298,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="144"/>
 
 
     </Grid>
